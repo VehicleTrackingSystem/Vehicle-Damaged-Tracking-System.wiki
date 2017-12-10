@@ -165,6 +165,7 @@ Diagram :
 
 
 ![](https://i.hizliresim.com/4GARNQ.png)
+
 Figure 5- Create Barcode ID
 
 Officer Use Case: Create Barcode ID.
@@ -281,6 +282,7 @@ Exception Path:
 
 
 Diagram: 
+
 ![](https://i.hizliresim.com/ROA6M6.png)
  
 
