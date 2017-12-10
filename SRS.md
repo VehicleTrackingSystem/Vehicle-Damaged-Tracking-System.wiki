@@ -124,6 +124,7 @@ Diagram:
 
 
 ![](https://i.hizliresim.com/yzWnO0.png)
+
 Figure 3-Following Status of the Car
 
 User Use Case: Following Status of the Car.
